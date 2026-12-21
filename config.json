@@ -1,0 +1,28 @@
+{
+  "targetPercent": 50,
+
+  "officeWifiSsids": [
+    "NECA-WLAN-AAD"
+  ],
+
+  "officeNetworkNames": [
+    "NECAU.NEC.COM.AU"
+  ],
+
+  "state": "",
+
+  "outlookLeave": true,
+
+  "offsiteTypes": {
+    "Travel": ["travel", "flight", "airport"],
+    "Customer site": ["customer", "client", "site visit", "onsite", "on-site", "on site"],
+    "Supplier": ["supplier", "vendor"],
+    "Conference": ["conference", "summit", "expo", "trade show", "seminar"],
+    "Training": ["training", "course"],
+    "Other": []
+  },
+
+  "offsiteMinHours": 4,
+
+  "notes": "state: ACT, NSW, NT, QLD, SA, TAS, VIC or WA - its public holidays come from holidays.json. Change it on the calendar page or with: wfo.cmd state NSW. officeWifiSsids: add the Wi-Fi name of another office here if it is different. outlookLeave: true to read classic Outlook - full-day Out of office events are offered as leave; Working elsewhere events, and Out of office events whose subject has one of the offsiteTypes words, are offered as off-site work (counted like office days) when they cover at least offsiteMinHours of the day. offsiteTypes: the off-site work types shown as buttons on the calendar, each with the words that sort notes and Outlook events into it; add, rename or remove types as you like."
+}
