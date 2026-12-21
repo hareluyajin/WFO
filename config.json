@@ -2,11 +2,11 @@
   "targetPercent": 50,
 
   "officeWifiSsids": [
-    "NECA-WLAN-AAD"
+    "YOUR-SSID"
   ],
 
   "officeNetworkNames": [
-    "NECAU.NEC.COM.AU"
+    "YOUR.COM"
   ],
 
   "state": "",
