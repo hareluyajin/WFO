@@ -32,8 +32,8 @@ It looks at the laptop's own network connections:
 
 | Signal | Counts as office? |
 |---|---|
-| Docked / LAN cable, and that **wired** adapter is on the `NECAU.NEC.COM.AU` domain network | Yes |
-| Wi-Fi connected to the corporate SSID `NECA-WLAN-AAD` | Yes |
+| Docked / LAN cable, and that **wired** adapter is on the `YOUR.COM.AU` domain network | Yes |
+| Wi-Fi connected to the corporate SSID `YOUR-SSID` | Yes |
 | Wi-Fi connected to **any other SSID** (home, café, hotel, phone hotspot, guest Wi-Fi), with or without the VPN | No |
 | VPN / virtual adapters (Fortinet, SonicWall, Citrix, …) | Never |
 
